@@ -62,3 +62,4 @@ Adopt one habit from day one: set the resonant peak before you touch the cutoff.
 Arturia Filter M12 is a product of Arturia. Windows is a trademark of Microsoft Corporation. All product names and trademarks are the property of their respective owners. This page is an independent write-up and is not affiliated with or endorsed by Arturia.
 
 <!-- m:872f23c58a -->
+
